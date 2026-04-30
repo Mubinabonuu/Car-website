@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porsche - Mukammallikka Intilish</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="avto.css">
+</head>
+<body>
+
+<input type="checkbox" id="menu-check">
+
+<label for="menu-check" class="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</label>
+
+<div id="carouselExampleRide" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="porsche-brand-container">
+        <h1 class="porsche-text">PORSCHE</h1>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <div class="video-container">
+                <video autoplay muted loop playsinline> 
+                    <source src="img/6.mp4" type="video/mp4">
+                </video>
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                    <h1 class="display-1 fw-bold text-uppercase" style="letter-spacing: 10px;">PORSCHE RUHI</h1>
+                    <p class="fs-4 fw-light text-uppercase" style="letter-spacing: 5px;">An'analar va innovatsiyalar chorrahasi</p>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <div class="video-container">
+                <video autoplay muted loop playsinline> 
+                    <source src="img/6.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="about-porsche py-5 bg-white text-dark">
+    <div class="container text-center py-5">
+        <h2 class="display-4 fw-bold mb-4">MUKAMMALLIKKA INTILISH</h2>
+        <p class="lead mx-auto" style="max-width: 800px;">
+            1948-yildan beri Porsche sport avtomobillari dunyosida muhandislik cho'qqisini zabt etib kelmoqda.
+        </p>
+    </div>
+</section>
+
+<section class="porsche-features container-fluid px-0">
+    <div class="row g-0">
+        <div class="col-md-4 position-relative overflow-hidden" style="height: 400px; cursor: pointer;" 
+             data-bs-toggle="modal" data-bs-target="#modalService">
+            <img src="https://assets.asaxiy.uz/product/items/desktop/d880b7372f6a409d0964158d6f6761f520240713152648925683cEtRiwVRT.jpg.webp" class="w-100 h-100 object-fit-cover" alt="Service">
+            <div class="position-absolute top-0 left-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-25 hover-overlay">
+                <h3 class="text-white fw-bold">XIZMAT KO'RSATISH</h3>
+            </div>
+        </div>
+
+        <div class="col-md-4 position-relative overflow-hidden" style="height: 400px; cursor: pointer;" 
+             data-bs-toggle="modal" data-bs-target="#modalDesign">
+            <img src="https://cdn.motor1.com/images/mgl/ZnKvO2/s1/2023-porsche-911-carrera-t-in-gulf-blue.jpg" class="w-100 h-100 object-fit-cover" alt="Design">
+            <div class="position-absolute top-0 left-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-25 hover-overlay">
+                <h3 class="text-white fw-bold">PORSCHE DESIGN</h3>
+            </div>
+        </div>
+
+        <div class="col-md-4 position-relative overflow-hidden" style="height: 400px; cursor: pointer;" 
+             data-bs-toggle="modal" data-bs-target="#modalExperience">
+            <img src="https://brook-drive.ru/wp-content/uploads/2024/11/porsche-911-carrrera-1.jpg" class="w-100 h-100 object-fit-cover" alt="Drive">
+            <div class="position-absolute top-0 left-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-25 hover-overlay">
+                <h3 class="text-white fw-bold">HAYDOVCHILIK TAJRIBASI</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-black text-white py-5">
+    <div class="container text-center">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/5/55/Porsche_logo.png" alt="Logo" style="height: 50px; filter: brightness(0) invert(1);" class="mb-4">
+        <p class="opacity-50"> 2026 Porsche. Barcha huquqlar himoyalangan.</p>
+    </div>
+</footer>
+
+<div class="modal fade" id="modalService" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-0 shadow-lg">
+      <div class="modal-header border-secondary">
+        <h5 class="modal-title">PORSCHE SERVICE</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <p class="opacity-75">Professional texnik xizmat ko'rsatish markazlarimizda har bir detalga alohida e'tibor qaratiladi. Biz faqat original ehtiyot qismlardan foydalanamiz.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalDesign" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-0 shadow-lg">
+      <div class="modal-header border-secondary">
+        <h5 class="modal-title">EKSKLYUZIV DIZAYN</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <p class="opacity-75">Porsche Design – bu faqat uslub emas, balki funksionallik va estetikaning mukammal uyg'unligidir. Har bir chiziqda sport ruhi aks etadi.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalExperience" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-0 shadow-lg">
+      <div class="modal-header border-secondary">
+        <h5 class="modal-title">HAYDOVCHILIK TAJRIBASI</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <p class="opacity-75">Rul qarshisida o'tirganingizda siz avtomobil bilan bir butunga aylanasiz. Porsche haydash – bu unutilmas hissiyotlar va maksimal boshqaruv demakdir.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="porsche-overlay">
+    <div class="cars-wrapper">
+        <h2 class="menu-title">PORSCHE MODELS</h2>
+        <ul>
+            <li>
+                <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#modal911">
+                    <img src="https://www.sportcar-center.com/photos/cars/custom/444391_GD8E8EiGIwxDS5Lc2jKqILhdy6QWfjKQ.jpg.optimized.jpg" alt="911 Carrera">
+                    <div class="car-info text-center mt-2">
+                        <span class="car-name d-block text-white fw-bold">911 Carrera</span>
+                        <span class="explore text-secondary small">Ko'rish</span>
+                    </div>
+                </a>
+            </li>
+            <li>
+                <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#modalTaycan">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/2020_Porsche_Taycan_4S_79kWh_Front.jpg" alt="Taycan">
+                    <div class="car-info text-center mt-2">
+                        <span class="car-name d-block text-white fw-bold">Taycan</span>
+                        <span class="explore text-secondary small">Ko'rish</span>
+                    </div>
+                </a>
+            </li>
+           <li>
+    <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#modalPanamera">
+        <img src="https://www.topgear.com/sites/default/files/2025/05/Porsche%20Panamera-06.jpg" alt="Panamera">
+        <div class="car-info">
+            <span class="car-name">Panamera</span>
+            <span class="explore">Ko'rish</span>
+        </div>
+    </a>
+</li>
+
+<li>
+    <a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#modalCayenne">
+        <img src="https://carsweek.ru/upload/iblock/9b1/ahjgejyyzrzv7dhzawh9mo2aj565nuoz.jpg" alt="Cayenne">
+        <div class="car-info">
+            <span class="car-name">Cayenne</span>
+            <span class="explore">Ko'rish</span>
+        </div>
+    </a>
+</li>
+        </ul>
+    </div>
+</div>
+
+<div class="modal fade" id="modal911" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-0 shadow-lg">
+      <div class="modal-header border-secondary">
+        <h5 class="modal-title">Porsche 911 Carrera</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div class="row g-0">
+          <div class="col-md-6">
+            <img src="https://www.sportcar-center.com/photos/cars/custom/444391_GD8E8EiGIwxDS5Lc2jKqILhdy6QWfjKQ.jpg.optimized.jpg" class="w-100 h-100 object-fit-cover" alt="911">
+          </div>
+          <div class="col-md-6 p-4">
+            <h4 class="mb-4" style="color: #d5001c;">Texnik Xarakteristikalar</h4>
+            <table class="table table-dark table-hover border-secondary">
+              <tr><td>Dvigatel:</td><td>3.0L Twin-Turbo Flat-6</td></tr>
+              <tr><td>Ot kuchi:</td><td>385 hp</td></tr>
+              <tr><td>0-100 km/soat:</td><td>4.2 soniya</td></tr>
+              <tr><td>Maks. tezlik:</td><td>293 km/soat</td></tr>
+            </table>
+            <p class="mt-3 opacity-75 small">Haqiyqiy sport mashinasi, tezlikni hush ko'ruvchilar uchun.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalTaycan" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-0 shadow-lg">
+      <div class="modal-header border-secondary">
+        <h5 class="modal-title">Porsche Taycan</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div class="row g-0">
+          <div class="col-md-6">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/2020_Porsche_Taycan_4S_79kWh_Front.jpg" class="w-100 h-100 object-fit-cover" alt="Taycan">
+          </div>
+          <div class="col-md-6 p-4">
+            <h4 class="mb-4" style="color: #d5001c;">Texnik Xarakteristikalar</h4>
+            <table class="table table-dark table-hover border-secondary">
+              <tr><td>Turi:</td><td>To'liq elektr</td></tr>
+              <tr><td>0-100 km/soat:</td><td>2.8 soniya (Turbo S)</td></tr>
+              <tr><td>Masofa:</td><td>512 km gacha</td></tr>
+              <tr><td>Tezkor quvvatlash:</td><td>800V tizimi</td></tr>
+            </table>
+            <p class="mt-3 opacity-75 small">Sport elektr avtomabili ovozsiz o'qdanda tez.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalPanamera" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-0 shadow-lg">
+      <div class="modal-header border-secondary">
+        <h5 class="modal-title">Porsche Panamera</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div class="row g-0">
+          <div class="col-md-6">
+            <img src="https://www.topgear.com/sites/default/files/2025/05/Porsche%20Panamera-06.jpg" class="w-100 h-100 object-fit-cover" alt="Panamera">
+          </div>
+          <div class="col-md-6 p-4">
+            <h4 class="mb-4" style="color: #d5001c;">Texnik Xarakteristikalar</h4>
+            <table class="table table-dark table-hover border-secondary">
+              <tr><td>Dvigatel:</td><td>2.9L V6 Twin-Turbo</td></tr>
+              <tr><td>Ot kuchi:</td><td>353 hp</td></tr>
+              <tr><td>0-100 km/soat:</td><td>4.8 soniya</td></tr>
+              <tr><td>Maks. tezlik:</td><td>270 km/soat</td></tr>
+            </table>
+            <p class="mt-3 opacity-75 small">Sport avtomobili unumdorligi va sedan qulayligining mukammal uyg'unligi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalCayenne" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-0 shadow-lg">
+      <div class="modal-header border-secondary">
+        <h5 class="modal-title">Porsche Cayenne</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div class="row g-0">
+          <div class="col-md-6">
+            <img src="https://carsweek.ru/upload/iblock/9b1/ahjgejyyzrzv7dhzawh9mo2aj565nuoz.jpg" class="w-100 h-100 object-fit-cover" alt="Cayenne">
+          </div>
+          <div class="col-md-6 p-4">
+            <h4 class="mb-4" style="color: #d5001c;">Texnik Xarakteristikalar</h4>
+            <table class="table table-dark table-hover border-secondary">
+              <tr><td>Dvigatel:</td><td>3.0L V6 Turbo</td></tr>
+              <tr><td>Ot kuchi:</td><td>348 hp</td></tr>
+              <tr><td>0-100 km/soat:</td><td>5.7 soniya</td></tr>
+              <tr><td>Maks. tezlik:</td><td>248 km/soat</td></tr>
+            </table>
+            <p class="mt-3 opacity-75 small">Har qanday yo'lda o'zini ishonchli his qiladigan eng ommabop Porsche SUV modeli.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
